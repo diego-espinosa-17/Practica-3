@@ -1,0 +1,12 @@
+C:\DIEGO 24612\Actividad3\Actividad3\obj\Debug\Actividad3.vbprojAssemblyReference.cache
+C:\DIEGO 24612\Actividad3\Actividad3\obj\Debug\Actividad3.Form1.resources
+C:\DIEGO 24612\Actividad3\Actividad3\obj\Debug\Actividad3.Resources.resources
+C:\DIEGO 24612\Actividad3\Actividad3\obj\Debug\Actividad3.vbproj.GenerateResource.cache
+C:\DIEGO 24612\Actividad3\Actividad3\obj\Debug\Actividad3.vbproj.CoreCompileInputs.cache
+C:\DIEGO 24612\Actividad3\Actividad3\bin\Debug\Actividad3.exe.config
+C:\DIEGO 24612\Actividad3\Actividad3\bin\Debug\Actividad3.exe
+C:\DIEGO 24612\Actividad3\Actividad3\bin\Debug\Actividad3.pdb
+C:\DIEGO 24612\Actividad3\Actividad3\bin\Debug\Actividad3.xml
+C:\DIEGO 24612\Actividad3\Actividad3\obj\Debug\Actividad3.exe
+C:\DIEGO 24612\Actividad3\Actividad3\obj\Debug\Actividad3.xml
+C:\DIEGO 24612\Actividad3\Actividad3\obj\Debug\Actividad3.pdb
