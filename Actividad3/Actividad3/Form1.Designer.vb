@@ -35,6 +35,23 @@ Partial Class Form1
         Me.Label6 = New System.Windows.Forms.Label()
         Me.Resultado = New System.Windows.Forms.Label()
         Me.calcular = New System.Windows.Forms.Button()
+        Me.Label7 = New System.Windows.Forms.Label()
+        Me.Label8 = New System.Windows.Forms.Label()
+        Me.Label9 = New System.Windows.Forms.Label()
+        Me.Label10 = New System.Windows.Forms.Label()
+        Me.Label11 = New System.Windows.Forms.Label()
+        Me.Label12 = New System.Windows.Forms.Label()
+        Me.Label13 = New System.Windows.Forms.Label()
+        Me.materia6 = New System.Windows.Forms.TextBox()
+        Me.materia7 = New System.Windows.Forms.TextBox()
+        Me.materia8 = New System.Windows.Forms.TextBox()
+        Me.materia9 = New System.Windows.Forms.TextBox()
+        Me.materia10 = New System.Windows.Forms.TextBox()
+        Me.materia11 = New System.Windows.Forms.TextBox()
+        Me.materia12 = New System.Windows.Forms.TextBox()
+        Me.Label14 = New System.Windows.Forms.Label()
+        Me.materia13 = New System.Windows.Forms.TextBox()
+        Me.mensaje = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'Label1
@@ -120,7 +137,7 @@ Partial Class Form1
         'Label6
         '
         Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(335, 20)
+        Me.Label6.Location = New System.Drawing.Point(290, 20)
         Me.Label6.Name = "Label6"
         Me.Label6.Size = New System.Drawing.Size(54, 13)
         Me.Label6.TabIndex = 10
@@ -130,7 +147,7 @@ Partial Class Form1
         '
         Me.Resultado.AutoSize = True
         Me.Resultado.Font = New System.Drawing.Font("Microsoft Sans Serif", 20.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Resultado.Location = New System.Drawing.Point(395, 50)
+        Me.Resultado.Location = New System.Drawing.Point(349, 50)
         Me.Resultado.Name = "Resultado"
         Me.Resultado.Size = New System.Drawing.Size(30, 31)
         Me.Resultado.TabIndex = 11
@@ -138,18 +155,174 @@ Partial Class Form1
         '
         'calcular
         '
-        Me.calcular.Location = New System.Drawing.Point(316, 119)
+        Me.calcular.Location = New System.Drawing.Point(280, 119)
         Me.calcular.Name = "calcular"
-        Me.calcular.Size = New System.Drawing.Size(109, 75)
+        Me.calcular.Size = New System.Drawing.Size(145, 103)
         Me.calcular.TabIndex = 12
         Me.calcular.Text = "Calcular Promedio"
         Me.calcular.UseVisualStyleBackColor = True
+        '
+        'Label7
+        '
+        Me.Label7.AutoSize = True
+        Me.Label7.Location = New System.Drawing.Point(13, 223)
+        Me.Label7.Name = "Label7"
+        Me.Label7.Size = New System.Drawing.Size(51, 13)
+        Me.Label7.TabIndex = 13
+        Me.Label7.Text = "Biologia ll"
+        '
+        'Label8
+        '
+        Me.Label8.AutoSize = True
+        Me.Label8.Location = New System.Drawing.Point(13, 253)
+        Me.Label8.Name = "Label8"
+        Me.Label8.Size = New System.Drawing.Size(100, 13)
+        Me.Label8.TabIndex = 14
+        Me.Label8.Text = "Educacion Fisica lV"
+        '
+        'Label9
+        '
+        Me.Label9.AutoSize = True
+        Me.Label9.Location = New System.Drawing.Point(13, 285)
+        Me.Label9.Name = "Label9"
+        Me.Label9.Size = New System.Drawing.Size(41, 13)
+        Me.Label9.TabIndex = 15
+        Me.Label9.Text = "Fisica ll"
+        '
+        'Label10
+        '
+        Me.Label10.AutoSize = True
+        Me.Label10.Location = New System.Drawing.Point(13, 322)
+        Me.Label10.Name = "Label10"
+        Me.Label10.Size = New System.Drawing.Size(111, 13)
+        Me.Label10.TabIndex = 16
+        Me.Label10.Text = "Formacion Humana lV"
+        '
+        'Label11
+        '
+        Me.Label11.AutoSize = True
+        Me.Label11.Location = New System.Drawing.Point(13, 351)
+        Me.Label11.Name = "Label11"
+        Me.Label11.Size = New System.Drawing.Size(58, 13)
+        Me.Label11.TabIndex = 17
+        Me.Label11.Text = "Literatura ll"
+        '
+        'Label12
+        '
+        Me.Label12.AutoSize = True
+        Me.Label12.Location = New System.Drawing.Point(13, 477)
+        Me.Label12.Name = "Label12"
+        Me.Label12.Size = New System.Drawing.Size(245, 13)
+        Me.Label12.TabIndex = 18
+        Me.Label12.Text = "Taller de Comunicacion y Colaboracion Efectiva lV"
+        '
+        'Label13
+        '
+        Me.Label13.AutoSize = True
+        Me.Label13.Location = New System.Drawing.Point(13, 433)
+        Me.Label13.Name = "Label13"
+        Me.Label13.Size = New System.Drawing.Size(222, 13)
+        Me.Label13.TabIndex = 19
+        Me.Label13.Text = "Taller de Habilidades para el Mundo Laboral ll"
+        '
+        'materia6
+        '
+        Me.materia6.Location = New System.Drawing.Point(145, 216)
+        Me.materia6.Name = "materia6"
+        Me.materia6.Size = New System.Drawing.Size(100, 20)
+        Me.materia6.TabIndex = 20
+        '
+        'materia7
+        '
+        Me.materia7.Location = New System.Drawing.Point(145, 250)
+        Me.materia7.Name = "materia7"
+        Me.materia7.Size = New System.Drawing.Size(100, 20)
+        Me.materia7.TabIndex = 21
+        '
+        'materia8
+        '
+        Me.materia8.Location = New System.Drawing.Point(145, 282)
+        Me.materia8.Name = "materia8"
+        Me.materia8.Size = New System.Drawing.Size(100, 20)
+        Me.materia8.TabIndex = 22
+        '
+        'materia9
+        '
+        Me.materia9.Location = New System.Drawing.Point(145, 315)
+        Me.materia9.Name = "materia9"
+        Me.materia9.Size = New System.Drawing.Size(100, 20)
+        Me.materia9.TabIndex = 23
+        '
+        'materia10
+        '
+        Me.materia10.Location = New System.Drawing.Point(145, 348)
+        Me.materia10.Name = "materia10"
+        Me.materia10.Size = New System.Drawing.Size(100, 20)
+        Me.materia10.TabIndex = 24
+        '
+        'materia11
+        '
+        Me.materia11.Location = New System.Drawing.Point(264, 430)
+        Me.materia11.Name = "materia11"
+        Me.materia11.Size = New System.Drawing.Size(100, 20)
+        Me.materia11.TabIndex = 25
+        '
+        'materia12
+        '
+        Me.materia12.Location = New System.Drawing.Point(264, 474)
+        Me.materia12.Name = "materia12"
+        Me.materia12.Size = New System.Drawing.Size(100, 20)
+        Me.materia12.TabIndex = 26
+        '
+        'Label14
+        '
+        Me.Label14.AutoSize = True
+        Me.Label14.Location = New System.Drawing.Point(13, 393)
+        Me.Label14.Name = "Label14"
+        Me.Label14.Size = New System.Drawing.Size(75, 13)
+        Me.Label14.TabIndex = 27
+        Me.Label14.Text = "Paraescolar lV"
+        '
+        'materia13
+        '
+        Me.materia13.Location = New System.Drawing.Point(145, 386)
+        Me.materia13.Name = "materia13"
+        Me.materia13.Size = New System.Drawing.Size(100, 20)
+        Me.materia13.TabIndex = 28
+        '
+        'mensaje
+        '
+        Me.mensaje.BackColor = System.Drawing.SystemColors.Menu
+        Me.mensaje.Font = New System.Drawing.Font("Microsoft Sans Serif", 20.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.mensaje.ForeColor = System.Drawing.Color.White
+        Me.mensaje.Location = New System.Drawing.Point(280, 253)
+        Me.mensaje.Name = "mensaje"
+        Me.mensaje.Size = New System.Drawing.Size(172, 97)
+        Me.mensaje.TabIndex = 29
+        Me.mensaje.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(446, 220)
+        Me.ClientSize = New System.Drawing.Size(487, 510)
+        Me.Controls.Add(Me.mensaje)
+        Me.Controls.Add(Me.materia13)
+        Me.Controls.Add(Me.Label14)
+        Me.Controls.Add(Me.materia12)
+        Me.Controls.Add(Me.materia11)
+        Me.Controls.Add(Me.materia10)
+        Me.Controls.Add(Me.materia9)
+        Me.Controls.Add(Me.materia8)
+        Me.Controls.Add(Me.materia7)
+        Me.Controls.Add(Me.materia6)
+        Me.Controls.Add(Me.Label13)
+        Me.Controls.Add(Me.Label12)
+        Me.Controls.Add(Me.Label11)
+        Me.Controls.Add(Me.Label10)
+        Me.Controls.Add(Me.Label9)
+        Me.Controls.Add(Me.Label8)
+        Me.Controls.Add(Me.Label7)
         Me.Controls.Add(Me.calcular)
         Me.Controls.Add(Me.Resultado)
         Me.Controls.Add(Me.Label6)
@@ -183,4 +356,21 @@ Partial Class Form1
     Friend WithEvents Label6 As Label
     Friend WithEvents Resultado As Label
     Friend WithEvents calcular As Button
+    Friend WithEvents Label7 As Label
+    Friend WithEvents Label8 As Label
+    Friend WithEvents Label9 As Label
+    Friend WithEvents Label10 As Label
+    Friend WithEvents Label11 As Label
+    Friend WithEvents Label12 As Label
+    Friend WithEvents Label13 As Label
+    Friend WithEvents materia6 As TextBox
+    Friend WithEvents materia7 As TextBox
+    Friend WithEvents materia8 As TextBox
+    Friend WithEvents materia9 As TextBox
+    Friend WithEvents materia10 As TextBox
+    Friend WithEvents materia11 As TextBox
+    Friend WithEvents materia12 As TextBox
+    Friend WithEvents Label14 As Label
+    Friend WithEvents materia13 As TextBox
+    Friend WithEvents mensaje As Label
 End Class
